@@ -8,7 +8,8 @@ Colección de proyectos desarrollados durante mi formación en Ciencia de Datos 
 | **Interconnect — clasificación de fuga de clientes** | Machine learning, scikit-learn, validación cruzada, evaluación y umbral de decisión | [Abrir repositorio independiente](https://github.com/ioribofo12-prog/interconnect-customer-churn) |
 | **Zuber — análisis de movilidad en Chicago** | SQL, CTE, funciones de ventana, Python, prueba de Welch | [Abrir repositorio independiente](https://github.com/ioribofo12-prog/zuber-chicago-taxi-sql) |
 | **Sweet Lift Taxi — pronóstico de demanda** | Series temporales, LightGBM, rezagos, validación cronológica | [Abrir repositorio independiente](https://github.com/ioribofo12-prog/sweet-lift-taxi-demand-forecast) |
+| **Computer Vision — regresión de edad** | EDA de imágenes, ResNet50, TensorFlow/Keras, transferencia de aprendizaje | [Abrir repositorio independiente (entrenamiento pendiente)](https://github.com/ioribofo12-prog/computer-vision-age-estimation) |
 
-Cada proyecto incorpora sus objetivos, metodología, resultados, limitaciones e instrucciones de ejecución. Este repositorio conserva el proyecto de análisis de vehículos; Interconnect, Zuber y Sweet Lift Taxi se publican de forma independiente para facilitar su evaluación.
+Cada proyecto incorpora sus objetivos, metodología, resultados, limitaciones e instrucciones de ejecución. Este repositorio conserva el proyecto de análisis de vehículos; Interconnect, Zuber, Sweet Lift Taxi y Computer Vision se publican de forma independiente para facilitar su evaluación.
 
 [Perfil profesional](https://github.com/ioribofo12-prog) · [Portafolio web](https://ioribofo12-prog.github.io/)
