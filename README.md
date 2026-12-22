@@ -6,7 +6,8 @@ Colección de proyectos desarrollados durante mi formación en Ciencia de Datos 
 | --- | --- | --- |
 | **Vehicle Market — análisis de anuncios de vehículos** | Python, pandas, Plotly, Streamlit, EDA, pruebas unitarias | [Abrir proyecto](proyecto7/) |
 | **Interconnect — clasificación de fuga de clientes** | Machine learning, scikit-learn, validación cruzada, evaluación y umbral de decisión | [Abrir repositorio independiente](https://github.com/ioribofo12-prog/interconnect-customer-churn) |
+| **Zuber — análisis de movilidad en Chicago** | SQL, CTE, funciones de ventana, Python, prueba de Welch | [Abrir repositorio independiente](https://github.com/ioribofo12-prog/zuber-chicago-taxi-sql) |
 
-Cada proyecto incorpora sus objetivos, metodología, resultados, limitaciones e instrucciones de ejecución. Este repositorio conserva el proyecto de análisis de vehículos; Interconnect se publica de forma independiente para facilitar su evaluación.
+Cada proyecto incorpora sus objetivos, metodología, resultados, limitaciones e instrucciones de ejecución. Este repositorio conserva el proyecto de análisis de vehículos; Interconnect y Zuber se publican de forma independiente para facilitar su evaluación.
 
 [Perfil profesional](https://github.com/ioribofo12-prog) · [Portafolio web](https://ioribofo12-prog.github.io/)
