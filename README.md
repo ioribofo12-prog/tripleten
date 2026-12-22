@@ -1,0 +1,12 @@
+# Proyectos de Ciencia de Datos | Jorge Luis Bustos Gonzalez
+
+Colección de proyectos desarrollados durante mi formación en Ciencia de Datos en TripleTen e Ingeniería Matemática (ESFM, IPN).
+
+| Proyecto | Habilidades | Documentación |
+| --- | --- | --- |
+| **Vehicle Market — análisis de anuncios de vehículos** | Python, pandas, Plotly, Streamlit, EDA, pruebas unitarias | [Abrir proyecto](proyecto7/) |
+| **Interconnect — clasificación de fuga de clientes** | Machine learning, scikit-learn, validación cruzada, evaluación y umbral de decisión | [Abrir repositorio independiente](https://github.com/ioribofo12-prog/interconnect-customer-churn) |
+
+Cada proyecto incorpora sus objetivos, metodología, resultados, limitaciones e instrucciones de ejecución. Este repositorio conserva el proyecto de análisis de vehículos; Interconnect se publica de forma independiente para facilitar su evaluación.
+
+[Perfil profesional](https://github.com/ioribofo12-prog) · [Portafolio web](https://ioribofo12-prog.github.io/)

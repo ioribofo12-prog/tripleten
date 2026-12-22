@@ -1,0 +1,13 @@
+{
+  "rows": 51525,
+  "columns": 13,
+  "date_start": "2018-05-01",
+  "date_end": "2019-04-19",
+  "duplicate_rows": 0,
+  "price_median": 9000.0,
+  "odometer_median_valid": 113000.0,
+  "days_listed_median": 33.0,
+  "pearson_price_odometer_complete_pairs": 43633,
+  "pearson_price_odometer": -0.42029896233720865,
+  "source_note": "Historical US vehicle listings; original CSV units, not completed sales."
+}
